@@ -155,9 +155,14 @@ const shresth = {
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=shresth-013&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-  <h3>🐍 Watch the snake eat my contributions</h3>
-  <img src="https://raw.githubusercontent.com/Shresth-013/Shresth-013/output/github-snake-dark.svg" alt="Snake eating my contribution graph" width="100%" />
+  <h3>🔁 How I Build</h3>
 </div>
+
+```mermaid
+flowchart LR
+    A["💡 Idea"] --> B["🎨 Design"] --> C["⚙️ Build"] --> D["🚀 Ship"] --> E["📚 Learn"]
+    E --> A
+```
 
 ---
 
